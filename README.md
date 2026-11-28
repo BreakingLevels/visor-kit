@@ -35,7 +35,7 @@ agent or your web app, and the person decides what each one may do. Nothing is s
 | Area | What you can do |
 |---|---|
 | **Glasses** | Read the link, battery, model and firmware, and whether the glasses are worn, folded or recording, as it changes. See every pair set up in Visor and switch the active one. Follow the glasses' motion and every touch and press. |
-| **Camera** | Take a photo straight into the phone's gallery. Start and stop videos and hyperlapses. Stream the camera live, up to 1080p over Wi-Fi Direct, with the microphones. Import what is on the glasses. |
+| **Camera** | Take a photo straight into the phone's gallery. Start and stop videos and hyperlapses. Stream the camera live, up to 1080p over Wi-Fi, with the microphones. Import what is on the glasses. |
 | **Display** | Show layouts with text, images, icons, buttons and video, and get the clicks. Keep cards of your own on the Display home's Briefing, beside Meta's weather and stocks, with details, pages, charts, buttons and live updates. Put a script on the teleprompter, and notifications on the Display. |
 | **Web apps** | Use every part of the VDK from JavaScript in a web app on the Display, and give the wearer's assistant the page's own tools. |
 | **Neural Band** | Receive every gesture, with the band left on the Display. Make it vibrate. With the band shared with the phone, read its motion on the wrist too. |

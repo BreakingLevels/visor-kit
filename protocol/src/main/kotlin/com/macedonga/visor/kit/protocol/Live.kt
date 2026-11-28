@@ -29,8 +29,8 @@ public class Feed<P, H> internal constructor(
 /** Every feed Visor sends. */
 public object Feeds {
     /**
-     * The glasses' camera, live, from Visor's Live view over Wi-Fi Direct: the video, and the microphones' audio when
-     * asked. While anyone watches, the glasses film and their capture light is on. Each kind starts with a record
+     * The glasses' camera, live, from Visor's Live view over Wi-Fi Direct or the Wi-Fi network chosen in its settings:
+     * the video, and the microphones' audio when asked. While anyone watches, the glasses film and their capture light is on. Each kind starts with a record
      * that configures its decoder, and the video then starts on a keyframe. Ends with [ErrorCode.NOT_CONNECTED], or
      * with [ErrorCode.FAILED] and a reason: `stopped` when the person stops the Live, else why it did not start or
      * gave up: `in_case`, `wifi_off`, `wifi_direct_denied`, `wifi_busy` (an import holds Wi-Fi), `vpn`, `no_key`,
