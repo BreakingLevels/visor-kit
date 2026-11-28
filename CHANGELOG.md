@@ -2,10 +2,21 @@
 
 ## Unreleased
 
+## 0.1.2
+
+### Added
+
+- VDK Lab, the Android sample: every part of the VDK on one app, a tab each for the glasses, camera, voice,
+  assistant, Display, motion and settings.
+
 ### Changed
 
 - The `visor` command's zip on each release carries a build provenance attestation:
   `gh attestation verify visor-<version>.zip -R macedonga/visor-kit` shows the workflow and commit that built it.
+
+### Fixed
+
+- The TypeScript client's errors for a web app without Visor access name the page as Visor shows it: Settings > Apps.
 
 ## 0.1.1
 
