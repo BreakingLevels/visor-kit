@@ -88,6 +88,22 @@ public class Visor internal constructor(private val client: KitClient) : AutoClo
             return open(KitClient(AndroidBinding(app)))
         }
 
+        /**
+         * Connects as [connect] does, but only to a Visor signed with one of [signers]: the SHA-256 digests of the
+         * signing certificates to trust, as `apksigner verify --print-certs` prints them, colons optional. Checked
+         * before the bind and on every reconnection, so a Visor replaced by an app signed otherwise never gets a call.
+         * Fails with [ErrorCode.REFUSED] for any other signer, besides what [connect] fails with.
+         */
+        public suspend fun connect(context: Context, signers: Collection<String>): Visor {
+            val app = context.applicationContext
+            val trusted = Signers(signers)
+            if (!isInstalled(app)) throw KitException(ErrorCode.VISOR_MISSING, "Visor is not installed.")
+            if (!trusted.trust(app)) {
+                throw KitException(ErrorCode.REFUSED, "The Visor installed is not signed with a certificate this app trusts.")
+            }
+            return open(KitClient(AndroidBinding(app, trusted)))
+        }
+
         /** Connects straight to [dispatcher] in this process, as [caller], with no binder in between: for FakeVisor. */
         @KitInternal
         public suspend fun connect(dispatcher: Dispatcher, caller: Caller): Visor =

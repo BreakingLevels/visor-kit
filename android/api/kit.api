@@ -144,6 +144,7 @@ public final class com/macedonga/visor/kit/Visor : java/lang/AutoCloseable {
 }
 
 public final class com/macedonga/visor/kit/Visor$Companion {
+	public final fun connect (Landroid/content/Context;Ljava/util/Collection;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public final fun connect (Landroid/content/Context;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public final fun isInstalled (Landroid/content/Context;)Z
 }

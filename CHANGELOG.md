@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### Added
+
+- `Visor.connect(context, signers)` connects only to a Visor signed with one of the given certificate digests, checked
+  before the bind and on every reconnection; any other fails with `refused`.
+
 ## 0.1.2
 
 ### Added
