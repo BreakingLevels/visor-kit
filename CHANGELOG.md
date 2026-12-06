@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### Changed
+
+- The TypeScript client sends its token as the WebSocket subprotocol `visor-token.<token>`, beside `visor-kit`, instead
+  of in the URL, where histories and logs kept it. It needs a Visor that reads the token there.
+
 ## 0.1.2
 
 ### Added

@@ -103,7 +103,8 @@ export class Visor {
 
   /** Connects to `url`, such as `ws://127.0.0.1:7333/rpc`, with a client's `token`, and says hello. */
   static async connect(url: string, token: string): Promise<Visor> {
-    const socket = new WebSocket(`${url}?token=${encodeURIComponent(token)}`);
+    // The token goes as a subprotocol, as browsers cannot set headers: never in the URL, where logs keep it.
+    const socket = new WebSocket(url, ["visor-kit", `visor-token.${token}`]);
     await new Promise<void>((resolve, reject) => {
       socket.addEventListener("open", () => resolve(), { once: true });
       socket.addEventListener("error", () => reject(new VisorError(GONE)), { once: true });
